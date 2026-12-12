@@ -30,25 +30,25 @@ class UserSeeder extends Seeder
             [
                 'name' => 'Rosa Quispe (Cajera Principal)',
                 'email' => 'cajero@eldorado.com',
-                'password' => Hash::make('cajero123'),
+                'password' => Hash::make('123456'),
                 'rol_id' => $cajeroRol->id,
             ],
             [
                 'name' => 'Juan Huamán (Mozo Salón)',
                 'email' => 'mozo@eldorado.com',
-                'password' => Hash::make('mozo123'),
+                'password' => Hash::make('123456'),
                 'rol_id' => $mozoRol->id,
             ],
             [
                 'name' => 'Chef Marcial Condori (Jefe de Cocina)',
                 'email' => 'cocina@eldorado.com',
-                'password' => Hash::make('cocina123'),
+                'password' => Hash::make('123456'),
                 'rol_id' => $cocinaRol->id,
             ],
             [
                 'name' => 'Beatriz Ccallo (Personal de Limpieza y Salón)',
                 'email' => 'limpieza@eldorado.com',
-                'password' => Hash::make('limpieza123'),
+                'password' => Hash::make('123456'),
                 'rol_id' => $limpiezaRol->id,
             ],
         ];
