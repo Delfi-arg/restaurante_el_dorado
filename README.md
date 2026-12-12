@@ -1,4 +1,4 @@
-# Sistema de Información Web – Restaurant “EL DORADO” (Espinar – Cusco)
+# Desarrollo de un Sistema de Información para el Restaurant "EL DORADO" en la provincia de ESPINAR – CUSCO
 
 El presente proyecto consiste en el desarrollo de un sistema de información web para el Restaurant **“EL DORADO”**, ubicado en la calle Colón s/n, en Espinar – Cusco.
 
