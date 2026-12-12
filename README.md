@@ -1,59 +1,124 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Sistema de Información Web – Restaurant “EL DORADO” (Espinar – Cusco)
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+El presente proyecto consiste en el desarrollo de un sistema de información web para el Restaurant **“EL DORADO”**, ubicado en la calle Colón s/n, en Espinar – Cusco.
 
-## About Laravel
+El sistema fue desarrollado utilizando Laravel y MySQL, aplicando la arquitectura MVC (Modelo-Vista-Controlador). Su principal finalidad es facilitar la administración del restaurante y mejorar el control de sus actividades diarias, dejando atrás los registros manuales que pueden ocasionar pérdidas de información o errores.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+A través de esta plataforma, el personal puede registrar pedidos, controlar las ventas, administrar los productos e insumos, gestionar las mesas y consultar reportes de manera más ordenada y sencilla.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Información Académica
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- **Institución:** Instituto de Educación Superior Tecnológico Público “ESPINAR”.
+- **Programa de Estudios:** Arquitectura de Plataformas y Servicios de Tecnologías de Información.
+- **Docente:** Ing. Juan Carlos Quirita Llasa.
+- **Autoras:** Delfina Taco Ancca y Wendy Lupaca Cardenas.
 
-## Learning Laravel
+## Módulos y roles del sistema
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+El sistema cuenta con diferentes módulos, organizados de acuerdo con las funciones que realiza cada trabajador del restaurante.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Los roles considerados son: Administrador, Mozo, Cocina, Cajero y Limpieza.
 
-## Laravel Sponsors
+### Principales módulos
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- **Dashboard General:** Permite visualizar un resumen de las actividades del restaurante, como las ventas, pedidos, estado de las mesas y alertas de productos con poco stock.
+- **Personal y Roles:** Facilita el registro y administración de los trabajadores, sus cuentas de acceso y los permisos según sus funciones.
+- **Plano de Mesas:** Permite conocer el estado de cada mesa, identificando cuáles están disponibles, ocupadas, pendientes de limpieza o en mantenimiento.
+- **Pedidos y Comandas:** Ayuda a registrar los pedidos de los clientes, indicando la mesa, los productos, las cantidades y las observaciones necesarias.
+- **Cocina (KDS):** Permite que el personal de cocina visualice los pedidos y actualice su estado mientras prepara los platos.
+- **Categorías, Productos e Insumos:** Sirve para organizar los productos de la carta, actualizar sus precios y llevar un mejor control de los insumos disponibles.
+- **Ventas y Boletas:** Permite registrar los pagos, emitir boletas y actualizar automáticamente el inventario según los productos vendidos.
+- **Limpieza:** Facilita el control de las mesas que necesitan limpieza o desinfección, además del registro de novedades.
+- **Reportes:** Permite consultar las ventas según fechas, revisar las boletas emitidas e identificar los productos más solicitados.
 
-### Premium Partners
+## Credenciales de acceso para las pruebas
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+Para comprobar el funcionamiento del sistema, se han creado cuentas de prueba para cada uno de los roles.
 
-## Contributing
+| Rol | Correo electrónico | Contraseña |
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Administrador | admin@eldorado.com | Admin123 |
+| Cajero | cajero@eldorado.com | 123456 |
+| Mozo | mozo@eldorado.com | 123456 |
+| Cocina | cocina@eldorado.com | 123456 |
+| Limpieza | limpieza@eldorado.com | 123456 |
 
-## Code of Conduct
+## Entorno y tecnologías utilizadas
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Para desarrollar el proyecto se utilizaron las siguientes herramientas y tecnologías:
 
-## Security Vulnerabilities
+- **Sistema operativo:** Windows 11.
+- **Servidor local:** XAMPP.
+- **Backend:** PHP 8.2 y Laravel.
+- **Base de datos:** MySQL.
+- **Frontend:** Blade, HTML5, CSS3, Bootstrap y JavaScript.
+- **Editor de código:** Visual Studio Code.
+- **Arquitectura:** Modelo-Vista-Controlador (MVC).
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## Instalación y ejecución del sistema
 
-## License
+Para ejecutar el proyecto en una computadora, se deben seguir los siguientes pasos:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### 1. Descargar el proyecto
+
+Clonar el repositorio desde GitHub y entrar a la carpeta del proyecto.
+
+```bash
+git clone https://github.com/delfi_arg/restaurante_el_dorado.git
+cd restaurante_el_dorado
+```
+
+### 2. Instalar las dependencias
+
+Ejecutar el siguiente comando para instalar los paquetes necesarios de Laravel.
+
+```bash
+composer install
+```
+
+### 3. Crear el archivo de configuración
+
+Copiar el archivo de ejemplo para generar el archivo `.env`.
+
+```bash
+copy .env.example .env
+```
+
+### 4. Generar la clave de seguridad
+
+```bash
+php artisan key:generate
+```
+
+### 5. Configurar la base de datos
+
+Ingresar a phpMyAdmin, crear una base de datos para el proyecto y colocar los datos de conexión correspondientes en el archivo `.env`.
+
+### 6. Ejecutar las migraciones
+
+Ejecutar el siguiente comando para crear las tablas y cargar los datos iniciales del sistema.
+
+```bash
+php artisan migrate --seed
+```
+
+### 7. Iniciar el sistema
+
+Finalmente, ejecutar el servidor local de Laravel.
+
+```bash
+php artisan serve
+```
+
+Después, abrir el navegador e ingresar a la siguiente dirección:
+
+http://127.0.0.1:8000
+
+## Autoras
+
+- Delfina Taco Ancca.
+- Wendy Lupaca Cardenas.
+
+**Instituto de Educación Superior Tecnológico Público Espinar – Cusco.**
+
+**Proyecto académico – 2026.**
